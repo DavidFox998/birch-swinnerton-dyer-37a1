@@ -1,0 +1,6 @@
+PARI stack size set to 536870912 bytes, maximum size set to 536870912
+a_37 = -1 (expect -1, nonsplit)
+G0: mismatches for n <= 110000: 0 []
+FE sign epsilon = Lambda(2)/Lambda(1) = 1.0000000000000000359
+PARI anchor L(Sym^2 f_37, 2) = 2.492262044273650774
+coeffs banked to 600000; A(1..8) = [1, 2, 6, 0, -1, 12, -6, 0]  A(37) = 1  A(37^2) = 1  A(37^3) = 1
